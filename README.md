@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/bt-dive-logo.svg" width="148" height="148" alt="BT Dive app icon: blue BT shape with a play triangle on a creamy square">
+  <img src="assets/bt-door-dive-icon.svg" width="148" height="148" alt="BT Door Dive icon: blue liquid square, ivory BT shape, cursor">
 </p>
 
 <h1 align="center">BT Dive™</h1>
